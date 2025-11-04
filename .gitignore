@@ -1,0 +1,19 @@
+# C/C++ build output
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+build/
+
+# VS Code: keep tasks/launch, ignore the rest
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
